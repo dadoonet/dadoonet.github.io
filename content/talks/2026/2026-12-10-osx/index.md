@@ -16,7 +16,7 @@ date: '2026-12-07'
 talk-lang: fr
 nolastmod: true
 draft: false
-#pdf: "2026/2026-12-09-open-source-experience.pdf"
+pdf: "2026/2026-12-10-osx.pdf"
 
 # Speaker specific fields
 #youtube: ""      # ID de la vidéo YouTube (ex: dQw4w9WgXcQ)
