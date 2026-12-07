@@ -1,7 +1,8 @@
 ---
 title: "Indexer ses documents bureautique avec la suite Elastic et FSCrawler"
 conference: 
-  name: "Opensource Experience"
+  name: "Open Source eXperience"
+  url: "https://www.opensource-experience.com/"
   city: "Paris"
   country: "France"
   country_code: "fr"

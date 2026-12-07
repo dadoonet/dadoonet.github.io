@@ -101,7 +101,7 @@ Quote URLs that contain `&` or other YAML-special characters. Blog posts still u
 AVIF is a modern image format with significantly better compression than PNG or JPEG. To convert an image using `ffmpeg`:
 
 ```sh
-ffmpeg -i input.png -c:v libsvtav1 -crf 30 -b:v 0 output.avif
+ffmpeg -i cover.png -c:v libsvtav1 -crf 30 -b:v 0 cover.avif
 ```
 
 - `-c:v libsvtav1`: use the SVT-AV1 encoder

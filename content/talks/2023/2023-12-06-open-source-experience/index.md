@@ -1,13 +1,13 @@
 ---
 title: "La potion magique pour faire progresser ta carrière"
 conference: 
-  name: "Open Source Experience"
+  name: 'Open Source eXperience'
+  url: "https://www.opensource-experience.com/"
   city: "Paris"
   country: "France"
   country_code: "fr"
   latitude: "48.856614"
   longitude: "2.352222"
-  url: "https://www.opensource-experience.com/"
 author: David Pilato
 avatar: /about/david_pilato.avif
 # talk: conferences
