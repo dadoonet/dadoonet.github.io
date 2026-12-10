@@ -5,7 +5,7 @@ conference:
   country: "Online"
   city: "Online"
   country_code: "online"
-  url: "https://audmns.com/ialHIsO"
+  url: "https://smartlinks.audiomeans.fr/l/ctrl-f-db7fcf12/"
   date: 2026-12-09
 authors:
   - author: Fabien Baligand

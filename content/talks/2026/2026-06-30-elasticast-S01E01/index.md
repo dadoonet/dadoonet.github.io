@@ -5,7 +5,7 @@ conference:
   country: "Online"
   city: "Online"
   country_code: "online"
-  url: "https://podcasts.apple.com/fr/podcast/elasticast/id1827906937"
+  url: "https://smartlinks.audiomeans.fr/l/ctrl-f-db7fcf12/"
   date: 2026-06-30
 authors:
   - author: Ivan Monnier
@@ -22,7 +22,7 @@ draft: false
 
 links:
   - title: "Version audio de l'émission"
-    url: "https://podcasts.apple.com/fr/podcast/comment-la-recherche-est-elle-devenue-le-socle-de/id1827906937?i=1000772940324"
+    url: "https://smartlinks.audiomeans.fr/l/ctrl-f-db7fcf12/comment-allier-souverainete-ia-et-observabilite-a-la-caisse-des-depots-c1ac0969"
     description: "Comment la recherche est-elle devenue le socle de l’IA générative ?"
 ---
 
