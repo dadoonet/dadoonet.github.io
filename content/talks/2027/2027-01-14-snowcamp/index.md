@@ -31,6 +31,8 @@ links:
     url: "https://github.com/dadoonet/video-search"
     description: "This demo shows how you can search for specific video moments using natural language queries."
 
+aliases:
+  - /snowcamp27
 ---
 
 Retrouver un moment précis dans des téraoctets d'archives vidéo, c'est littéralement chercher un flocon dans une botte de neige. Vous savez pertinemment que ce fameux "soleil" de Jean-Michel dans la poudreuse a été filmé... mais allez-vous vraiment visionner 12 heures de rushs GoPro en x4 pour le débusquer ?
